@@ -16,4 +16,4 @@ This repository contains **no copyrighted game assets, XEX binaries, or RPF arch
 
 ## Support the Project
 If you want to support the development of this port:
-[![Donate with PayPal](https://shields.io)](https://www.paypal.me/nachogutierrez850)
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://www.paypal.me/nachogutierrez850)
