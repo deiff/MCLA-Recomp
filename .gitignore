@@ -1,0 +1,12 @@
+out/
+build/
+.vs/
+EXTRAIDO/
+*.xex
+*.rpf
+*.iso
+*.exe
+*.obj
+*.pdb
+*.ilk
+ppc/
