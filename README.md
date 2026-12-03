@@ -2,14 +2,26 @@
 
 Native static recompilation port of **Midnight Club: Los Angeles** (RAGE Engine) for Windows x64 using **XenonRecomp**, CMake, and `clang-cl`.
 
+## Boot Log Preview
+![Boot Log](boot_log.png)
+
 ## Current Status
-- [x] Native XEX loader & decompression (`Base=0x82000000`, 30,168 RAGE functions linked)
-- [x] Xbox 360 Virtual & Physical memory manager (`0x41000000` / `0xA0000000`-`0xB8800000`)
-- [x] RPF filesystem mounting (`xarchive_audlo.rpf`, `xarchive_cache.rpf`)
-- [x] Multi-threaded RAGE worker & GPU threads initialization (`VdInitializeEngines`, EDRAM/HSIO)
-- [ ] Kernel semaphore/task queue synchronization (`sub_821C90C0` - In Progress)
-- [ ] Graphics backend (Xenos PM4 -> D3D11 / Vulkan)
-- [ ] XInput & XAudio2 integration
+- [x] **XEX Loader & Decompression:** Native loading (`Base=0x82000000`) with 30,168 RAGE functions and 246 Xbox 360 kernel imports linked.
+- [x] **Memory Manager:** Virtual (`0x41000000`) and Xenos physical memory (`0xA0000000`-`0xB8800000`) allocation.
+- [x] **Filesystem:** RPF archive mounting (`xarchive_audlo.rpf`, `xarchive_cache.rpf`).
+- [x] **Threading & GPU Init:** 14 RAGE worker/GPU threads spawned, `VdInitializeEngines` and EDRAM/HSIO retraining completed.
+- [ ] **Kernel Sync:** Task queue semaphore synchronization (`sub_821C90C0` - In Progress).
+- [ ] **Renderer:** Xenos PM4 command buffer translation to D3D11 / Vulkan.
+- [ ] **Input & Audio:** XInput and XAudio2 / XMA integration.
+
+## Building
+1. Recompile the game executable using **XenonRecomp** into `ppc/`.
+2. Configure and build with CMake + `clang-cl` (Visual Studio 2022 x64):
+```bat
+cmake -B out/build/x64-Release -G Ninja
+cmake --build out/build/x64-Release
+```
+3. Place your legally extracted game files (`default.xex` and `.rpf` archives) inside `EXTRAIDO/midmets4/`.
 
 ## Legal Notice
 This repository contains **no copyrighted game assets, XEX binaries, or RPF archives**. You must provide your own legally dumped copy of the game.

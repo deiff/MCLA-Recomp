@@ -10,3 +10,5 @@ EXTRAIDO/
 *.pdb
 *.ilk
 ppc/
+
+asistente.py
