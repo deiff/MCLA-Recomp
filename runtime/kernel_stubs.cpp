@@ -72,21 +72,9 @@ PPC_FUNC(__imp__XamLoaderLaunchTitle) {
     ctx.r3.u64 = 0;
 }
 
-PPC_FUNC(__imp__DbgPrint) {
-    static bool logged = false;
-    printf("[STUB] __imp__DbgPrint\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
 PPC_FUNC(__imp____C_specific_handler) {
     static bool logged = false;
     printf("[STUB] __imp____C_specific_handler\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__MmQueryAddressProtect) {
-    static bool logged = false;
-    printf("[STUB] __imp__MmQueryAddressProtect\n"); fflush(stdout);
     ctx.r3.u64 = 0;
 }
 
@@ -117,12 +105,6 @@ PPC_FUNC(__imp__KeBugCheckEx) {
 PPC_FUNC(__imp__RtlCompareMemoryUlong) {
     static bool logged = false;
     printf("[STUB] __imp__RtlCompareMemoryUlong\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__NtQueryVirtualMemory) {
-    static bool logged = false;
-    printf("[STUB] __imp__NtQueryVirtualMemory\n"); fflush(stdout);
     ctx.r3.u64 = 0;
 }
 
@@ -324,18 +306,6 @@ PPC_FUNC(__imp__XamUserGetXUID) {
     ctx.r3.u64 = 0;
 }
 
-PPC_FUNC(__imp__XamFree) {
-    static bool logged = false;
-    printf("[STUB] __imp__XamFree\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__XamAlloc) {
-    static bool logged = false;
-    printf("[STUB] __imp__XamAlloc\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
 PPC_FUNC(__imp__XamTaskShouldExit) {
     static bool logged = false;
     printf("[STUB] __imp__XamTaskShouldExit\n"); fflush(stdout);
@@ -351,36 +321,6 @@ PPC_FUNC(__imp__XamTaskCloseHandle) {
 PPC_FUNC(__imp__XamTaskSchedule) {
     static bool logged = false;
     printf("[STUB] __imp__XamTaskSchedule\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__XamContentCreateEx) {
-    static bool logged = false;
-    printf("[STUB] __imp__XamContentCreateEx\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__XamContentClose) {
-    static bool logged = false;
-    printf("[STUB] __imp__XamContentClose\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__XamContentCreateEnumerator) {
-    static bool logged = false;
-    printf("[STUB] __imp__XamContentCreateEnumerator\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__XamContentGetDeviceState) {
-    static bool logged = false;
-    printf("[STUB] __imp__XamContentGetDeviceState\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__XamContentGetDeviceData) {
-    static bool logged = false;
-    printf("[STUB] __imp__XamContentGetDeviceData\n"); fflush(stdout);
     ctx.r3.u64 = 0;
 }
 
@@ -456,12 +396,6 @@ PPC_FUNC(__imp__KeBugCheck) {
     ctx.r3.u64 = 0;
 }
 
-PPC_FUNC(__imp__KeAcquireSpinLockAtRaisedIrql) {
-    static bool logged = false;
-    printf("[STUB] __imp__KeAcquireSpinLockAtRaisedIrql\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
 PPC_FUNC(__imp__KeRaiseIrqlToDpcLevel) {
     static bool logged = false;
     printf("[STUB] __imp__KeRaiseIrqlToDpcLevel\n"); fflush(stdout);
@@ -477,12 +411,6 @@ PPC_FUNC(__imp__KfLowerIrql) {
 PPC_FUNC(__imp__KeTryToAcquireSpinLockAtRaisedIrql) {
     static bool logged = false;
     printf("[STUB] __imp__KeTryToAcquireSpinLockAtRaisedIrql\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__KeReleaseSpinLockFromRaisedIrql) {
-    static bool logged = false;
-    printf("[STUB] __imp__KeReleaseSpinLockFromRaisedIrql\n"); fflush(stdout);
     ctx.r3.u64 = 0;
 }
 
@@ -540,18 +468,6 @@ PPC_FUNC(__imp__XAudioSubmitRenderDriverFrame) {
     ctx.r3.u64 = 0;
 }
 
-PPC_FUNC(__imp__KfReleaseSpinLock) {
-    static bool logged = false;
-    printf("[STUB] __imp__KfReleaseSpinLock\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__KfAcquireSpinLock) {
-    static bool logged = false;
-    printf("[STUB] __imp__KfAcquireSpinLock\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
 PPC_FUNC(__imp__sprintf) {
     static bool logged = false;
     printf("[STUB] __imp__sprintf\n"); fflush(stdout);
@@ -564,51 +480,15 @@ PPC_FUNC(__imp__VdEnableDisableClockGating) {
     ctx.r3.u64 = 0;
 }
 
-PPC_FUNC(__imp___vsnprintf) {
-    static bool logged = false;
-    printf("[STUB] __imp___vsnprintf\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
 PPC_FUNC(__imp__VdShutdownEngines) {
     static bool logged = false;
     printf("[STUB] __imp__VdShutdownEngines\n"); fflush(stdout);
     ctx.r3.u64 = 0;
 }
 
-PPC_FUNC(__imp__VdIsHSIOTrainingSucceeded) {
-    static bool logged = false;
-    printf("[STUB] __imp__VdIsHSIOTrainingSucceeded\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
 PPC_FUNC(__imp__VdInitializeScalerCommandBuffer) {
     static bool logged = false;
     printf("[STUB] __imp__VdInitializeScalerCommandBuffer\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__KeLeaveCriticalRegion) {
-    static bool logged = false;
-    printf("[STUB] __imp__KeLeaveCriticalRegion\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__VdRetrainEDRAM) {
-    static bool logged = false;
-    printf("[STUB] __imp__VdRetrainEDRAM\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__VdRetrainEDRAMWorker) {
-    static bool logged = false;
-    printf("[STUB] __imp__VdRetrainEDRAMWorker\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__KeEnterCriticalRegion) {
-    static bool logged = false;
-    printf("[STUB] __imp__KeEnterCriticalRegion\n"); fflush(stdout);
     ctx.r3.u64 = 0;
 }
 
@@ -879,18 +759,6 @@ PPC_FUNC(__imp__XamVoiceSubmitPacket) {
 PPC_FUNC(__imp__XamVoiceCreate) {
     static bool logged = false;
     printf("[STUB] __imp__XamVoiceCreate\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__XamInputGetCapabilities) {
-    static bool logged = false;
-    printf("[STUB] __imp__XamInputGetCapabilities\n"); fflush(stdout);
-    ctx.r3.u64 = 0;
-}
-
-PPC_FUNC(__imp__XamInputGetState) {
-    static bool logged = false;
-    printf("[STUB] __imp__XamInputGetState\n"); fflush(stdout);
     ctx.r3.u64 = 0;
 }
 
