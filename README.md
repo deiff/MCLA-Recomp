@@ -2,17 +2,19 @@
 
 Native static recompilation port of **Midnight Club: Los Angeles** (RAGE Engine) for Windows x64 using **XenonRecomp**, CMake, and `clang-cl`.
 
-## Boot Log Preview
-![Boot Log](boot_log.png)
+## Title Screen Preview (Direct3D 11 @ 60 FPS)
+<img width="1919" height="1046" alt="Screenshot_1" src="https://github.com/user-attachments/assets/cd0692fa-11b5-437c-8168-23418a1b9d42" />
+
 
 ## Current Status
 - [x] **XEX Loader & Decompression:** Native loading (`Base=0x82000000`) with 30,168 RAGE functions and 246 Xbox 360 kernel imports linked.
-- [x] **Memory Manager:** Virtual (`0x41000000`) and Xenos physical memory (`0xA0000000`-`0xB8800000`) allocation.
+- [x] **Memory Manager & RSC5 Streaming:** Virtual (`0x41000000`) and Xenos physical memory (`0xA0000000`-`0xB9E00000`) allocation + native C++ streaming `DEFLATE/zlib` decompression.
 - [x] **Filesystem:** RPF archive mounting (`xarchive_audlo.rpf`, `xarchive_cache.rpf`).
-- [x] **Threading & GPU Init:** 14 RAGE worker/GPU threads spawned, `VdInitializeEngines` and EDRAM/HSIO retraining completed.
-- [ ] **Kernel Sync:** Task queue semaphore synchronization (`sub_821C90C0` - In Progress).
-- [ ] **Renderer:** Xenos PM4 command buffer translation to D3D11 / Vulkan.
-- [ ] **Input & Audio:** XInput and XAudio2 / XMA integration.
+- [x] **Threading & Kernel Sync:** 16 RAGE worker threads spawned and synchronized stably without crashes.
+- [x] **2D/UI Renderer (Direct3D 11):** Win32 + D3D11 SwapChain (`1280x720`), HLSL shaders, Xenos 2D texture untiling (`DXT1`/`DXT3`/`DXT5`/`RGBA`), reaching the **Title Screen (`PRESS START`)** at 60 FPS.
+- [ ] **Input (`XamInputGetKeystroke` / `XNotifyGetNext`):** Accepting `START` input on the Title Screen to enter the main menu.
+- [ ] **3D Scene & Audio:** Full 3D geometry draw calls (`TRIANGLELIST`) and `XAudio2` / `XMA` audio output.
+
 
 ## Building
 1. Recompile the game executable using **XenonRecomp** into `ppc/`.
